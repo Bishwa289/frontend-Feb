@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassLists in js</title>
+    <style>
+        .highliter {
+            background-color: red;
+            color: yellow;
+            font-size: 30px;
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="heading">Hello Everyone, Welcome to ClassLists</h1>
+
+    <button onclick="addStyle()">Add Style</button>
+    <button onclick="removeStyle()">RemoveStyle</button>
+    <button onclick="toggleStyle()">Toggle Style</button>
+    <button onclick="containStyle()">Contain Style</button>
+
+    <script>
+        function addStyle() {
+            let text = document.getElementById("heading");
+            text.classList.add("highliter");
+        }
+
+        function removeStyle() {
+            let text = document.getElementById("heading");
+            text.classList.remove("highliter");
+        }
+
+        function toggleStyle() {
+            let text = document.getElementById("heading");
+            text.classList.toggle("highliter");
+        }
+
+        function containStyle() {
+            let text = document.getElementById("heading");
+            if (text.classList.contains("highliter")){
+                alert("ClassList contains highliter");
+            } else {
+                alert("ClassList does not contain highliter");
+            }
+        }
+    </script>
+</body>
+</html>

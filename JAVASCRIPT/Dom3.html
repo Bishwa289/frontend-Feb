@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute DOM</title>
+</head>
+<body>
+    <a href="https://www.google.com">Click to visit google</a>
+
+    <button onclick="setAttr()">Set Attribute</button>
+    <button onclick="getAttr()">Get Attribute</button>
+    <button onclick="removeAttr()">Remove Attribute</button>
+
+    <script>
+        function setAttr() {
+            document.querySelector("a").setAttribute("href", "https://www.youtube.com");
+            document.querySelector("a").innerHTML = "Click to visit youtube";
+        }
+        function getAttr() {
+            let link = document.querySelector("a").getAttribute("href");
+            alert("The link is: " + link);
+        }
+        function removeAttr() {
+            let url = document.querySelector("a").removeAttribute("href");
+            alert("The href attribute has been removed.");
+        }
+    </script>
+</body>
+</html>

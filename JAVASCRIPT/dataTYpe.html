@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a = 10; 
+        a = "Hello"; //can be reinitialized with a different data type
+        //we can change the data type of a variable in JavaScript because it is a dynamically typed language
+        var a = 30;
+        //var allows redeclaration and reassignment and this is not a good practice because it can lead to bugs and confusion in the code
+
+        let b = 20; 
+        b = "World"; // can be reinitialized with a different data type
+        //let b = 40; // This will cause an error because let does not allow redeclaration in the same scope
+
+        const c = 50; // Number
+        // c = 60; // This will cause an error because const does not allow reassignment
+        // const c = 70; // This will also cause an error because const does not allow redeclaration in the same scope
+
+
+    //scope - function var
+    function test() {
+        var x = 10; // function scope
+        console.log(x); // Output: 10
+    }
+    test();
+    // console.log(x); // This will cause an error because x is not defined outside the function
+
+    
+    //scope - block let and const
+    if (true) {
+        let y = 20; // block scope
+        const pi = 3.14; // block scope
+        console.log(y); // Output: 20
+        console.log(pi); // Output: 3.14
+    }
+    // console.log(y); // This will cause an error because y is not defined outside the block
+    // console.log(pi); // This will cause an error because pi is not defined outside the block
+
+    //let can also be declared inside functions and blocks, but it cannot be redeclared in the same scope, while const cannot be redeclared or reassigned in the same scope.
+
+
+
+    //variables are Case sensitive
+    //variables A-Z, a-z, 0-9, _ and $ are allowed but cannot start with a number
+    //variables cannot be reserved keywords like var, let, const, if, else, etc.
+    
+    //standard cases for variables
+    var firstName = "John"; // camelCase
+    var last_name = "Doe"; // snake_case
+    var $age = 30; // can start with $
+
+
+    </script>
+</body>
+</html>

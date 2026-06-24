@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables</title>
+</head>
+<body>
+
+    <!--Table is used to display data in tabular form. It consists of rows and columns.
+    The <table> element is used to create a table, 
+    <tr> element is used to create a row,
+    <th> element is used to create a header cell, 
+    <td> element is used to create a data cell.-->
+    
+    <!--we cant give height in table tag because it is not supported-->
+    <!--but we can give height to individual cells using the "height" attribute-->
+    <table border="1" width="50%">
+
+        <!-- caption is used to provide a title for the table. It is placed inside the table element and can be styled using CSS. -->
+        <!--"caption side" is used to specify the position to "top or bottom"-->
+        <!--"text-align" is used to specify the alignment of the caption text. It can be "left, right, center or justify". -->
+        <caption style="caption-side: bottom; text-align: right;">Cricket Players of IPL</caption>
+
+        <!-- 1st row -->
+        <tr>
+            <th><h1>Sl no.</h1></th>
+            <th>Name</th>
+            <th>Team</th>
+        </tr>
+
+        <!-- 2nd row -->
+        <tr>
+            <td style="height: 500px;">1</td>
+            <td>Virat Kohli</td>
+            <td>RCB</td>
+        </tr>
+
+        <!-- 3rd row -->
+        <tr>
+            <td>2</td>
+            <td>MS Dhoni</td>
+            <td>CSK</td>
+        </tr>
+
+        <!-- 4th row -->
+        <tr>
+            <td>3</td>
+            <td>Rohit Sharma</td>
+            <td>MI</td>
+        </tr>
+    </table>
+</body>
+</html>

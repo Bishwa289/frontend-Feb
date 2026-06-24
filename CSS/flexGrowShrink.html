@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex-grow and flex-shrink</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .flexContainer {
+            display: flex;
+            width: 80%;
+            /* Fixed width to observe the effect */
+            gap: 10px;
+            /* Adds space between buttons */
+
+            justify-content: center;
+        }
+
+        .btn {
+            width: 100px;
+            padding: 10px;
+            font-size: 16px;
+            text-align: center;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+
+        #btn1 {
+            flex-grow: 1; /* This button will grow to fill available space */
+            order: 3;
+        }
+        
+        #btn2 {
+            flex-shrink: 1; /* This button will shrink if necessary */
+            order: 2;
+        }
+
+        #btn3 {
+            /* No flex-grow or flex-shrink, it will maintain its size */
+            order: 1;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="flexContainer">
+        <button class="btn" id="btn1">Button 1</button>
+        <button class="btn" id="btn2">Button 2</button>
+        <button class="btn" id="btn3">Button 3</button>
+    </div>
+</body>
+
+</html>

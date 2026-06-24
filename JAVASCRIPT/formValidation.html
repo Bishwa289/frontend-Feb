@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation in JS</title>
+</head>
+<body>
+
+    <!-- HTML/formValidation.html -->
+
+    <form id="myForm">
+
+        <!-- Not Empty, Between 3-15 characters, Only letters, numbers, and underscores -->
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Username">
+        <br><br>
+
+        <!-- Letters, numbers, ., -, _ before @, valid domain name after @, a dot + at least 2 letters example(gmail.com) -->
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Email">
+        <br><br>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Password">
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <script>
+
+        let i = document.getElementById("username");
+        let f = document.getElementById("myForm");
+
+        // Allow only letters, numbers and underscore while typing
+        i.addEventListener("keypress", (e) => {
+
+            const pattern = /^[a-zA-Z0-9_]$/;
+
+            if (!pattern.test(e.key)) {
+                e.preventDefault();
+            }
+        });
+
+        // Prevent automatic form submission
+        f.addEventListener("submit", (e) => {
+
+            e.preventDefault();
+
+            // Username Validation
+            let regex = /^[a-zA-Z0-9_]{3,15}$/;
+            let un = document.getElementById("username").value.trim();
+
+            if (un == "") {
+                alert("Username cannot be empty");
+            }
+            else if (!regex.test(un)) {
+                alert("Username must be 3-15 characters and contain only letters, numbers, and underscores");
+            }
+            else {
+
+                // Email Validation
+                let regex1 = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+                let em = document.getElementById("email").value.trim();
+
+                if (em == "") {
+                    alert("Email cannot be empty");
+                }
+                else if (!regex1.test(em)) {
+                    alert("Email is invalid");
+                }
+                else {
+
+                    // Password Validation
+                    // At least one lowercase letter
+                    // At least one uppercase letter
+                    // At least one digit
+                    // At least one special character
+                    // Minimum length 8
+                    let regex2 = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+                    let pwd = document.getElementById("password").value.trim();
+
+                    if (pwd == "") {
+                        alert("Password cannot be empty");
+                    }
+                    else if (!regex2.test(pwd)) {
+                        alert("Password must contain at least one lowercase letter, one uppercase letter, one number, one special character and be at least 8 characters long");
+                    }
+                    else {
+
+                        alert("Form submitted successfully");
+
+                        // Submit the form manually after all validations pass
+                        f.submit();
+                    }
+                }
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

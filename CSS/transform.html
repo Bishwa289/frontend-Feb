@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+    #container {
+        background-color: lightblue;
+        position: relative;
+        height: 50px;
+        width: 50px;
+        border: 2px solid black;
+        top: 150px;
+        left: 400px;
+    }
+    #container:hover {
+        /* transform: translate(400px, 150px) rotate(45deg) scale(1.5) skew(10deg, 20deg); */
+        transform-origin: top left;
+        transform: scale(1.5) rotate(45deg);
+    }
+    /* transform is a CSS property that allows you to apply various transformations to an element, such as translation, rotation, scaling, and skewing
+        the transform property can take multiple values, which will be applied in the order they are specified
+        translate(x, y) will move the element by x pixels horizontally and y pixels vertically
+        rotate(angle) will rotate the element by the specified angle in degrees
+        scale(sx, sy) will scale the element by sx times horizontally and sy times vertically and if you want to scale the element uniformly, you can use the shorthand scale(s) where s is the scaling factor
+        skew(ax, ay) will skew the element by ax degrees horizontally and ay degrees vertically and if you want to skew the element uniformly, you can use the shorthand skew(a) where a is the skewing angle in degrees
+        you can also use the shorthand transform: translateX(x), translateY(y), rotateX(angle), rotateY(angle), scaleX(sx), scaleY(sy), skewX(ax), skewY(ay) */
+
+    /* transform-origin is a CSS property that specifies the point around which a transformation is applied
+        the default value of transform-origin is center, which means that the transformation will be applied around the center of the element
+        you can specify the transform-origin using keywords (top, bottom, left, right, center) or using length values (px, %, etc.) */    
+
+    </style>
+</head>
+<body>
+    <div id="container">Sexy</div>
+</body>
+</html>

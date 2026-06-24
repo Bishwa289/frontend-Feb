@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Sizing in CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-shadow: 10px 10px 5px goldenrod;
+        }
+
+        .nb {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            border: 10px solid blue;
+            padding: 20px;
+            margin: 10px;
+        }
+        /* Normal Box is same as Content Box */
+        
+
+        .bb {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            border: 10px solid blue;
+            box-sizing: border-box;
+            padding: 20px;
+            margin: 10px;
+        }
+        /* height and width does not change with border and padding in border-box but margin does */
+        
+
+        .cb {
+            width: 200px;
+            height: 100px;
+            background-color: lightblue;
+            border: 10px solid blue;
+            box-sizing: content-box;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        /* Content Box is the default box-sizing value, so it behaves the same as the normal box. */
+    </style>
+</head>
+<body>
+    <h1>Box Sizing in CSS</h1>
+    <br>
+    <div class="nb">Normal Box</div>
+    <div class="bb">Border Box</div>
+    <div class="cb">Content Box</div>
+</body>
+</html>

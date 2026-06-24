@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+}/* by default all the elements have some margin and padding so to remove that we use this code */
+
+div {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border: 5px dashed red;
+    padding: 20px;
+    margin: 30px 20px; /* this will give 30px margin to top and bottom and 20px margin to left and right. 
+    if there are 4 values then it will be applied in the order of top, right, bottom and left.
+    if there are 3 values then the first value top, the second value left and right and the third value bottom.
+    if there are 2 values then the first value top and bottom and the second value left and right.
+    */
+
+    background-clip: content-box; /* this will make the background color to be applied only to the content area. */
+
+    outline: 5px solid green; /* this will create an outline around the element which is outside the border. */
+    box-shadow: -20px -18px 10px lightcoral; /* this will create a shadow around the element. 
+    the first value horizontal offset,second value vertical offset and the third value blur radius. */
+
+}/* this is the box model which consists of content, padding, border and margin. */
+
+/* the height and width of the element will be applied to the content area only. */

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+        body{
+            background-color: green;
+            animation-name: colorchange;
+            animation-duration: 3s;
+        }
+
+        .animated-box {
+            width: 300px;
+            height: 300px;
+            background-color: blue;
+            animation: slideIn 5s ease-in-out infinite ; /*alternate*/
+        }
+
+        @keyframes colorchange {
+            0% {
+                background-color: lightblue;
+            }
+            50% {
+                background-color: lightcoral;
+            }
+            100% {
+                background-color: lightblue;
+            }
+        }
+        /* this will create a smooth transition between the colors, creating a pulsing effect */
+
+        @keyframes slideIn {
+            0% {
+                transform: translateX(-100%);
+            }
+            100% {
+                transform: translateX(+500%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="animated-box">
+        <p>This is an animated box.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur v
+            eniam perspiciatis, ab numquam voluptatum, ut consequatur itaque ea mol
+            estias fugit excepturi voluptatem totam explicabo eius tempora id deser
+            unt praesentium accusamus. Lorem ipsum dolor sit amet consectetu
+            r adipisicing elit. Repellendus aliquid saepe quod accusamus distinctio
+             voluptatum dolor placeat eligendi aliquam, iure voluptate libero quae tenetur 
+             exercitationem labore ad! Quasi, non nam.
+        </p>
+    </div>
+</body>
+</html>

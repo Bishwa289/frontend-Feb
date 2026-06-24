@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframes</title>
+</head>
+
+<body>
+    <h1>My WebPage</h1>
+    <p>This is my webpage and i am learning html</p>
+
+
+
+    <!--iframe is used to embed another webpage inside the current webpage-->
+    <iframe src="https://www.flipkart.com" 
+        name="frame1" 
+        width="30%" 
+        height="200px" 
+        scrolling="yes" 
+        frameborder="1"
+        title="kodnest website">
+    </iframe>
+    <!--frameborder="0" removes the border around the iframe and scrolling="yes" allows scrolling within the iframe-->
+    <!--iframe is a inline frame element -->
+
+    <iframe srcdoc='<h1>Welcome to Kodnest</h1>
+            <p>Kodnest is a platform for learning coding and programming languages.</p>
+            <a href="https://www.kodnest.com" target="frame1">Visit Kodnest</a>' 
+        name="frame2" 
+        width="40%"
+        height="200px" 
+        scrolling="yes" 
+        frameborder="1" 
+        title="kodnest website">
+    </iframe>
+    <!--srcdoc attribute is used to provide the HTML content directly within the iframe tag. It allows you to define the content of the iframe without needing an external source. In this example, the iframe will display a heading, a paragraph, and a link to the Kodnest website. The link will open in the first iframe (frame1) when clicked.-->
+    <!--target attribute specifies which iframe to open the link in. In this case, "frame1" refers to the first iframe defined above.-->
+
+</body>
+</html>

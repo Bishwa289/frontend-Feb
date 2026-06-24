@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popups in Javascript</title>
+</head>
+<body>
+    <script>
+        //alert
+        alert("This is an alert box"); //it will show a popup with the message and an OK button
+
+        //confirm
+        let result = confirm("Do you want to continue?"); //it will show a popup with the message and two buttons OK and Cancel
+        document.write(result); // it will print true if the user clicks on OK and false if the user clicks on Cancel
+        document.write("<br>"); // it will print a new line
+        document.write("You have clicked on " + (result ? "OK" : "Cancel")); // it will print You have clicked on OK if the user clicks on OK and You have clicked on Cancel if the user clicks on Cancel
+        document.write("<br>"); // it will print a new line
+
+
+        //prompt
+        let name = prompt("What is your name?"); //it will show a popup with the message and an input field and two buttons OK and Cancel
+        document.write(name); // it will print the value entered by the user in the input field if the user clicks on OK and null if the user clicks on Cancel
+
+        //write a simple prompt to add two numbers and show the result in an alert box
+        let num1 = prompt("Enter the first number:");
+        let num2 = prompt("Enter the second number:");
+        let sum = Number(num1) + Number(num2); // it will convert the strings to numbers and add them
+        alert("The sum of " + num1 + " and " + num2 + " is " + sum); // it will show a popup with the message and the sum of the two numbers
+        
+        //prompt takes input as string so we need to convert it to number before performing any arithmetic operation otherwise it will concatenate the two strings instead of adding them
+
+    </script>
+</body>
+</html>

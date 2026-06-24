@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient</title>
+    <style>
+        #lg {
+            height: 300px;
+            /* background: linear-gradient(to right, red, yellow, blue); */
+            background: linear-gradient(45deg, red, yellow, blue);
+            
+        }
+
+        #rg {
+            /* background: radial-gradient(circle, red, yellow, blue); */
+            background: radial-gradient(circle at top left, red 10%, yellow 50%, blue 78%);
+            /* here % represents the position of the color stop. blue 10% means the blue color will start at 10% of the gradient */
+            width: 400px;
+        }
+
+        #cg {
+            background: conic-gradient(red 0deg 90deg, yellow 90deg 180deg, blue 180deg 270deg);
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Linear Gradient</h1>
+    <div id="lg"></div>
+
+    <h2>Radial Gradient</h2>
+    <div id="rg" style="height: 300px;"></div>
+
+    <h3>Conical Gradient</h3>
+    <div id="cg"></div>
+</body>
+</html>

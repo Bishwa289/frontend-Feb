@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add and Remove</title>
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>DOM manipulation</h1>
+    <button onclick="addBox()">Add Box</button>
+    <button onclick="removeBox()">Remove Box</button>
+    <script>
+
+        let count = 1;
+        function addBox() {
+            //let b = document.querySelector("body");
+            let box = document.createElement("div");
+            box.innerText = "Box" + count;
+            document.body.appendChild(box);
+            //b.appendChild(box);
+            count++;
+        }
+
+        function removeBox() {
+            let box = document.querySelector("div");
+            document.body.removeChild(box);
+        }
+    </script>
+</body>
+</html>

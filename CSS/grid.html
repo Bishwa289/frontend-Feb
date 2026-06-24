@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Grid</title>
+    <style>
+        .gridContainer {
+            background-color: aqua;
+            display: grid;
+            padding: 10px;
+            /* grid-template-columns: 2fr 2fr 2fr; */
+            /* grid-template-columns: repeat(3, 1fr); this will give 3 1fr */
+            grid-template-rows: 1fr 1fr;
+            /* grid-tempelate-rows: auto auto auto */
+            /* gap: 29px; */
+            /* row-gap: 10px; */
+            /* column-gap: 30px; */
+            /* gap: 10px 30px; */
+            grid-template-areas:
+                "item1 item2 item3"
+                "item4 item5 item6";
+
+            .item1 {
+                grid-area: item1;
+                background-color: red;
+                
+            }    
+
+        }
+
+        .gridContainer div {
+            background-color: green;
+            font-size: 30px;
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="gridContainer">
+        <div class="item1">Item 1</div>
+        <div class="item2">Item 2</div>
+        <div class="item3">Item 3</div>
+        <div class="item4">Item 4</div>
+        <div class="item5">Item 5</div>
+        <div class="item6">Item 6</div>
+    </div>
+</body>
+</html>

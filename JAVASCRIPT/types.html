@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Types of Adding JavaScript in HTML</title>
+    <!-- Internal JavaScript -->
+    <!-- <script defer>
+        // Internal JavaScript code goes here
+        
+        function message() {
+            // alert("Button clicked! This is an example of an event handler.");
+            document.write("<h1>This is an example of internal JavaScript.</h1>");
+            console.log("This message is logged from internal JavaScript.");
+        }
+    </script> when we use script here we use defer
+              defer make the script execute after the HTML is parsed -->
+</head>
+<body>
+    <h1>Types of Adding JavaScript in HTML</h1>
+    <button onclick="message()">Click me</button>
+    <button onclick="message1()">Click me too</button>
+
+    <p id="message1"></p>
+
+    <!--Internal JavaScript-->
+    <!-- <script>
+        // Internal JavaScript code goes here
+        
+        function message() {
+            // alert("Button clicked! This is an example of an event handler.");
+            document.write("<h1>This is an example of internal JavaScript.</h1>");
+            console.log("This message is logged from internal JavaScript.");
+        }
+    </script> -->
+    <!-- writing js here makes the code more maintainable and reusable and avoids crashes -->
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

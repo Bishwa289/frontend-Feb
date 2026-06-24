@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <h2>User Form</h2>
+    <hr>
+    <form>
+        <label for="un">Name: </label>
+        <input type="text" id="un" name="username" id="un" placeholder="Enter Your Name" pattern="^[A-Za-z]{2,10}$" value="abc">
+        <br>
+        <br>
+        <!--write expression to check first letter is capital-->
+        <label for="firstCapital">Name (First letter capital): </label>
+        <input type="text" id="firstCapital" name="name1" placeholder="Enter Your Name" pattern="^[A-Z]{1}[a-z]{1,50}$">
+        <!--this excepts only first letter capital and rest small letters with minmum 1 and maximum 50 letters-->
+        <br>
+        <br>
+        <label for="firstLastName">enter your first and last name</label>
+        <input type="text" id="firstLastName" name="nam" placeholder="enter your name..." pattern="^[A-Z]{1}[a-z]{1,50} [A-Z]{1}[a-z]{1,50}$">
+        <br>
+        <br>
+        <label for="phone1">Enter 10 digit phone number1</label>
+        <input type="tel" id="phone1" name="phonea" placeholder="enter your phone number1..." pattern="^[0-9]{10}$">
+        <br>
+        <br>
+        <label for="phone2">Enter 10 digit phone number2</label>
+        <input type="tel" id="phone2" name="phoneb" placeholder="enter your phone number2..." pattern="^\d{3}-\d{3}-\d{4}$">
+        <br>
+        <br>
+        <label for="phone3">Enter 10 digit phone number3</label>
+        <input type="tel" id="phone3" name="phonec" placeholder="enter your phone number3..." pattern="^[6-9]{1}[0-9]{9}$">
+        <br>
+        <br>
+        <label for="phone4">Enter 10 digit phone number4</label>
+        <input type="tel" id="phone4" name="phoned" placeholder="enter your phone number4..." pattern="^\+91[6-9]{1}\d{2}-\d{3}-\d{4}$">
+        <br>
+        <br>
+        <label for="pwd1">Enter Password1: </label>
+        <input type="password" id="pwd1" name="password1" placeholder="Enter your password..." pattern="^.{8,}$">
+        <br>
+        <br>
+        <label for="pwd2">Enter Password2: </label>
+        <input type="password" id="pwd2" name="password2" placeholder="Enter your password..." pattern="^[A-Za-z\d@!#$%^&*+\-]{8,}$">
+        <br>
+        <br>
+        <label for="pwd3">Enter Password3: </label>
+        <input type="password" id="pwd3" name="password3" placeholder="Enter your password..." pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$">
+        <br>
+        <br>
+        <label for="pwd3">Enter Password3: </label>
+        <input type="password" id="pwd4" name="password4" placeholder="Enter your password..." pattern="^(?=.*[a-z]{2,})(?=.*[A-Z]{2,})(?=.*\d{2,})[A-Za-z\d]{8,}$">
+        <br>
+        <br>
+        <label for="pwd4">Enter Password4: </label>
+        <input type="password" id="pwd5" name="password5" placeholder="Enter your password..." pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!% *? &#])[A-Za-z\d@$!% *? &#]{12,}$">
+        <br>
+        <br>
+        <label for="email">Enter Email: </label>
+        <input type="email" id="email" name="email" placeholder="Enter your emali.." pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$">
+        <br>
+        <br>
+        <Button type="submit">Match Pattern</Button>
+    </form>
+</body>
+</html>

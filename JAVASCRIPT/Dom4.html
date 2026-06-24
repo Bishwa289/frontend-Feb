@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events in javaScript</title>
+    <style>
+        #container {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Mouse Events</h2>
+    <div id="container"></div>
+
+    //input box to see keyboard events
+    <br>
+    <input type="text">
+    <script>
+        let container = document.getElementById("container");
+        container.addEventListener("click", function() {
+            container.style.backgroundColor = "green";
+        });
+
+        container.addEventListener("dblclick", function() {
+            container.style.backgroundColor = "blue";
+        });
+
+        container.addEventListener("mouseover", function() {
+            container.style.backgroundColor = "yellow";
+        });
+
+        container.addEventListener("mouseout", function() {
+            container.style.backgroundColor = "black";
+        });
+
+        container.addEventListener("mousemove", (e) => {
+            container.innerText = `X value ${e.offsetX} Y value ${e.offsetY}`;
+        })
+
+        container.addEventListener("mouseleave", () => {
+            alert("dont move outside the box");
+        });
+
+
+
+        //keyboard events
+        let input = document.querySelector("input");
+        input.addEventListener("keydown", () => {
+            console.log("The Key is pressed is " + event.key);
+        });
+
+        input.addEventListener("keyup", () => {
+            console.log("The Key is released is " + event.key);
+        });
+
+        input.addEventListener("keypress", () => {
+            const pattern = /^[a-zA-Z]$/;
+            if (!pattern.test(event.key)) {
+                event.preventDefault();
+            }
+        });
+
+
+        //window events
+        window.addEventListener("DOMContentLoaded", () => {
+            alert("The page has finished loading.");
+        });
+
+        window.addEventListener("resize", () => {
+            alert("The page has been resized.");
+        });
+
+        window.addEventListener("scroll", () => {
+            console.log("The page has been scrolled.", window.scrollY);
+        });
+    </script>
+</body>
+</html>

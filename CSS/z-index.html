@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>z-index</title>
+    <style>
+    #container1 {
+        background-color: lightblue;
+        height: 100px;
+        width: 100px;
+        position: relative;
+        z-index: 2;
+    }
+    #container2 {
+        background-color: lightgreen;
+        height: 100px;
+        width: 100px;
+        position: relative;
+        z-index: 5;
+        bottom: 40px;
+    }
+    #container3 {
+        background-color: lightcoral;
+        height: 100px;
+        width: 100px;
+        position: relative;
+        z-index: 3;
+        bottom: 50px;
+    }
+
+    /* z-index is a CSS property that specifies the stack order of elements
+        elements with a higher z-index value will be displayed in front of elements with a lower z-index value
+        z-index only works on positioned elements (position: relative, position: absolute, position: fixed, or position: sticky)
+        z-index can be a positive or negative integer */ 
+
+    </style>
+</head>
+<body>
+    <div id="container1">container1</div>
+    <div id="container2">container2</div>
+    <div id="container3">container3</div>
+</body>
+</html>

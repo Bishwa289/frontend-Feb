@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>media</title>
+</head>
+<body>
+    <h1>Image</h1>
+        <!--% is used to make height and width according to browser window-->
+        <!--img is a inline element-->
+        <img src="virat.jpg" alt="image not found" width="20%" height="20%" title="virat is very funny"/>
+
+        <!--clickable image that redirects to royal challengers website-->
+        <a href="https://www.royalchallengers.com" target="_blank"><img src="virat3.jpg" alt="image not found" width="500px" height="300px"></a>
+    <h2>Video</h2>
+
+        <!--video is a inline element-->
+        <!--poster attribute is used for display thumbnail of video-->
+        <video src="viratfunny.mp4" 
+        controls 
+        autoplay
+        muted
+        loop
+        width="20%"
+        height="20%"
+        poster="virat2.jpg">This text is for developers, if video is not loaded they will know what is present in the video tag and this text will come when the video is not available</video>
+        <!--autoplay only work when muted attribute is also present-->
+    
+        <h3>Audio</h3>
+        <audio src="viratfunnyaudio.mp3" controls 
+        autoplay
+        muted
+        loop></audio>
+        <!--here also autoplay only work when muted attribute is also present-->
+        <!--src can be a URL or a local file path-->
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1>DOM Elements</h1>
+
+    <p id="paraId" class="blueText">getElementById</p>
+    <p class="blueText">getElementsByClassName</p>
+    <p>getElementsByTagName</p>
+    <p>querySelector</p>
+    <p>querySelectorAll</p>
+
+    <button onclick="changeColor()">Click me to change color</button>
+
+    <script>
+
+        document.querySelector("h1").innerText = "DOM Manipulation using JavaScript";
+        document.getElementsByTagName("p")[0].style.color = "red";
+        document.getElementById("paraId").style.fontSize = "30px";
+
+        let blueText = document.getElementsByClassName("blueText");
+        for (let i = 0; i < blueText.length; i++) {
+            blueText[i].style.color = "blue";
+            blueText[i].style.textDecoration = "underline";
+        }
+        function changeColor() {
+            let p = document.getElementsByTagName("p");
+            for (let i = 0; i < p.length; i++) {
+                p[i].style.color = "green";
+                p[i].style.backgroundColor = "yellow";
+            }// because elements are stored in an array, we can use a for loop to access each element
+    }
+
+
+    </script>
+</body>
+</html>

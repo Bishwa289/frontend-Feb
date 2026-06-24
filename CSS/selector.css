@@ -1,0 +1,97 @@
+/* prefrence order of selectors:
+1. id selector
+2. class selector
+3. tag/type selector
+4. universal selector
+5. group selector
+6. attribute selector
+7. descendant selector
+8. child selector
+9. adjacent sibling selector
+10. general sibling selector
+11. pseudo-class selector
+12. pseudo-element selector
+*/
+
+
+
+/* this is universal selector which will select all the elements in the document and apply the css to it. */
+* {
+    font-style: italic;
+    font-weight: bold;
+    color: blue;
+}
+
+/* tag/type selector */
+p {
+    background-color: burlywood;
+}
+
+/* id selector - unique */
+#idSel {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* class selector */
+.pinkpara {
+    color: pink;
+    font-weight: bold;
+}
+
+.line {
+    text-decoration: dotted underline;
+}
+
+/* group selector */
+h1, ul {
+    color: green;
+    background-color: aquamarine;
+}
+
+/* attribute selector[] */
+input[type="text"] {
+    background-color: lightblue;
+    color: gold;
+}
+
+/* descendant selector */
+ul li {
+    color: purple;
+} /* class selector is given more preference than the descendant selector. */
+/* descendant selector select all the child elements of the parent element. */
+
+
+/* child selector */
+ul > li {
+    list-style-type: square;
+}/*child selector select the direct child of the parent element. */
+
+/* adjacent sibling selector */
+h2 + p{
+    color: green;
+    font-style: italic;
+} /* adjacent sibling selector is used to select an element that is immediately preceded by another element. its precedence comes after the child selector. */
+
+/* general sibling selector */
+h3 ~ p {
+    color: orange;
+    font-style: italic;
+} /* general sibling selector is used to select all the elements that are siblings of a specified element. its precedence comes after the adjacent sibling selector. */
+
+/* pseudo-class selector */
+#list2 li:first-child {
+    color: red;
+} /* pseudo-class selector is used to select elements based on their state or position. its precedence comes after the general sibling selector. */
+
+#list2 li:nth-child(4) {
+    color: green;
+} /* pseudo-class selector is used to select elements based on their state or position. its precedence comes after the general sibling selector. */
+
+
+/* pseudo-element selector */
+p::first-letter {
+    color: red;
+    font-size: 200%;
+} /* pseudo-element selector is used to select a part of an element. its precedence comes after the pseudo-class selector. */

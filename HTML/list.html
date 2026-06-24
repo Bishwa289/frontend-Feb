@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML List</title>
+</head>
+<body>
+    <h3>Ordered List</h3>
+    <!--default list style is 1,2...-->
+    <ol type="A" start="53">
+        <!--type attribute specifies the type of list item marker. 
+        It can be "1" for numbers, "A" for uppercase letters, "a" for 
+        lowercase letters, "I" for uppercase Roman numerals, and "i"
+         for lowercase Roman numerals.-->
+
+        <!--start attribute specifies the starting value of the list. 
+        It can be used with ordered lists to specify the starting number or letter number.-->
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ol>
+
+    <hr>
+
+    <h3>Unordered List</h3>
+    <!--default bullet style is disc-->
+    <ul type="circle">
+        <!--type attribute specifies the type of list item marker. 
+        It can be "disc" for filled circle, "circle" for hollow circle, and "square" for filled square.-->
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <hr>
+
+    <h3>Definition List</h3>
+    <dl>
+        <!--"dl" element is used to create a definition list.-->
+        <dt>HTML</dt>
+        <!--"dt" element is used to define a term in a description list.-->
+        <dd>HyperText Markup Language</dd>
+        <!--"dd" element is used to describe the term in a description list.-->
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets</dd>
+    </dl>
+
+    <hr>
+
+    <h3>Nested Lists</h3>
+    <ol>
+        <li>fruits
+            <ul>
+                <li>guava</li>
+                <li>mango</li>
+            </ul>
+        </li>
+        <li>vegetables
+            <ul>
+                <li>brinjal</li>
+                <li>potato</li>
+            </ul>
+        </li>
+        <li>Resturants
+            <ul type="square">
+                <li>VEG RESTURANT
+                    <dl>
+                        <dt>dal fry</dt>
+                        <dd>dal fry is a popular Indian dish prepared with lentils and spices.</dd>
+                        <dt>paneer butter masala</dt>
+                        <dd>paneer butter masala is a creamy and delicious Indian dish made with paneer and a rich tomato-based sauce.</dd>
+                    </dl>
+                </li>
+                <li>Non-VEG RESTURANT
+                    <dl>
+                        <dt>Chicken butter masala</dt>
+                        <dd>Chicken butter masala is a rich and flavorful Indian dish made with chicken and a creamy tomato-based sauce.</dd>
+                        <dt>Chicken tikka</dt>
+                        <dd>Chicken tikka is a popular Indian dish made with marinated chicken pieces grilled to perfection.</dd>
+                    </dl>
+                </li>
+            </ul>
+        </li>
+    </ol>
+</body>
+</html>

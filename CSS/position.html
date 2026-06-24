@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position in css</title>
+    <style>
+    #static {
+        position: static;
+        background-color: lightblue;
+        height: 100px;
+        width: 100px;
+    }
+    /* static is the default position value for all elements, it means that the element 
+    will be positioned according to the normal flow of the document, and it will not be 
+    affected by top, bottom, left, or right properties */
+
+    #relative {
+        position: relative;
+        background-color: lightcoral;
+        height: 100px;
+        width: 2000px;
+        left: 200px;
+        bottom: 100px;
+    }
+    /* position: relative will position the element according to the normal flow of the document, but it will be offset by the values of top, bottom, left, and right properties
+        the space for the element will still be reserved in the normal flow of the document, even if it is offset */
+
+    #parent {
+        position: relative;
+        background-color: lightgreen;
+        height: 200px;
+        width: 200px;
+        border: 2px solid purple;
+    }       
+
+
+    /* position: absolute will position the element relative to its nearest positioned ancestor
+        to make this happen the parent element must have a position value other than static
+        if the parent element does not have a position value other than static, the element will be positioned relative to the initial containing block or body
+        same when there is no positioned ancestor */
+    #child {
+        position: absolute;
+        background-color: lightyellow;
+        height: 50px;
+        width: 50px;
+        border: 2px solid black;
+        top: 30px;
+        left: 20px;
+    }
+
+    #fixed {
+        position: fixed;
+        background-color: lightgray;
+        height: 100px;
+        width: 100px;
+        bottom: 0px;
+        right: 100px;
+    }
+    /* position: fixed will position the element relative to the viewport, which means that it will always be in the same position even when the page is scrolled
+        the element will not be affected by top, bottom, left, or right properties */
+
+
+    #container {
+        height: 500px;
+        width: 500px;
+        background-color: lightcoral;
+    }
+
+    #sticky {
+        position: sticky;
+        background-color: lightpink;
+        height: 100px;
+        width: 100px;
+        top: 0px;
+    }
+    /*bottom property is not used with position: sticky, it is ignored, and the element will only stick to the top of the viewport when it reaches the top of the viewport during scrolling */
+    /* left will work with position: sticky, and it will position the element horizontally based on the left value, but it will not affect the sticky behavior of the element but 
+       right will not work with position: sticky */
+    /* position: sticky will position the element based on the user's scroll position
+        it toggles between relative and fixed, depending on the scroll position
+        it is treated as relative until it crosses a specified threshold, at which point it is treated as fixed */
+
+     /*sticky → sticks to nearest scrollable container
+        if there is no scrollable container, it will stick to the viewport
+        if there are multiple scrollable containers, it will stick to the nearest one */   
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="sticky">Sticky div</div>
+    </div>
+    <div id="static">Static div</div>
+    <div id="relative">Relative div</div>
+
+    
+
+    <div id="parent">
+        <div id="child">Child div</div>
+    </div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisgggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggsicing elit. Possimus, dicta. Autem, dolorem? Quisquam, cum quam! Dolor minus quidem saepe accusantium eveniet similique eius at ipsum, ab molestias deleniti nesciunt voluptas dignissimos provident. Quasi sequi, omnis, repudiandae maxime beatae quidem perspiciatis sit nostrum, officiis eveniet ratione nihil? Voluptatem architecto eaque at. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Facilis dolorem blanditiis illum! Corporis ut ad nobis iusto iure similique sunt, asperiores ipsam reprehenderit labore modi dicta quo dolor recusandae sint. Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, placeat rerum saepe sit illo quas ratione, perferendis, velit illum fugit labore. Voluptate, cum quia enim iste dignissimos consequuntur in voluptatibus? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi voluptates sequi deserunt. Beatae, mollitia! Unde, iste delectus quod similique quos voluptas cum at! Sit minus suscipit quam iure iste quae. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae, eum nam! Nihil magnam quia dignissimos harum dolor veniam recusandae quibusdam! Officia quam animi aspernatur eligendi dolor praesentium modi voluptates! Possimus. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae, placeat nostrum labore molestiae cupiditate distinctio voluptatum minus tenetur architecto neque similique pariatur illo error iusto aperiam qui quam quisquam necessitatibus? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi officiis itaque, aliquid ducimus libero tenetur eius, suscipit, veritatis at voluptatem non molestias. Quae porro, minima harum reprehenderit ut totam doloribus.</p>
+    <div id="fixed">fixed div</div>
+</body>
+</html>
